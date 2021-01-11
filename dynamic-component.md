@@ -4,7 +4,7 @@ Dodgeball game
 
 our game on itch website:
 
-https://aviv-jessie.itch.io/assignment9
+https://aviv-jessie-omri.itch.io/authenthic-dodgeball
 
 
 **Dodgeball game- try to hit me and keep moving**
